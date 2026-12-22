@@ -1,0 +1,2 @@
+name = "Trupti"
+print(name)
